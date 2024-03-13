@@ -52,6 +52,7 @@ Push SING INST.
 Push REPT.  
 Hold down CONT.  
 ⟹ Program should run slowly.  
+Release REPT.
 
 ### Start with SING INST
 Push STOP.  
