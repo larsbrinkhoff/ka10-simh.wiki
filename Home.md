@@ -1,5 +1,16 @@
 # Testing the PiDP-10 - lights and switches
 
+Sample program:
+```
+d 1000 MOVEI 0,777
+d 1001 ROT 0,1
+d 1002 DATAO PI,0
+d 1003 MOVEI 2,700000
+d 1004 JFCL
+d 1005 SOJN 2,1004
+d 1006 JRST 1001
+```
+
 ### Starting
 Enter start address in address switches.  
 Push START.  
@@ -30,14 +41,17 @@ Push STOP.
 Push SING INST.  
 Push CONT.  
 ⟹ Program should execute one instruction.  
-⟹ RUN light should remain off.
+⟹ RUN light should remain off.  
 Release STOP.  
 Push CONT.
 ⟹ Program should continue where it left off.  
 ⟹ RUN light should turn on.
 Push SING INST.
 ⟹ Program should stop.  
-⟹ RUN light should turn off.
+⟹ RUN light should turn off.  
+Push REPT.  
+Hold down CONT.  
+⟹ Program should run slowly.  
 
 ### Start with SING INST
 Push STOP.  
