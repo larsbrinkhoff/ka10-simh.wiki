@@ -1,5 +1,3 @@
-# Testing the PiDP-10 - lights and switches
-
 Sample program:
 ```
 d 1000 MOVEI 1,777
